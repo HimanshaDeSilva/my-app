@@ -20,19 +20,19 @@ function App() {
         <input
           className="input"
           type="text"
-          value={item}
+          value={input}
           onChange={e=> setInput(e.target.value)}
         ></input>
       </div>
-      <button className="button" onClick={addHandle()}>
+      <button className="button" onClick={addHandle}>
         Add Item
       </button>
       {console.log(item, "items")}
-      {/* <ul>
+      <ul>
         {item.map((item, index) => (
           <li key={index}>{item}</li>
         ))}
-      </ul> */}
+      </ul>
     </>
   );
 }
