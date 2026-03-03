@@ -1,16 +1,21 @@
-# React + Vite
+Avantrio-assessment
+Part1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+System Architecture: Describe whether you would choose a monolithic or microservices-based architecture and why. A simple/high-level diagram to illustrate the system architecture.
+Answer: If the system is large scale and if one part of the system can run without depending we can choose microservices. For an example payment and Order process can be two be seperated. if the one doesn't work it does not affect to other. But its cost affective. Doesnot suitable for small scale projects
 
-Currently, two official plugins are available:
+Database Design: Which type of database (SQL or NoSQL) would you choose? A simple/high-level diagram to illustrate the database design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Rendering Approach: Would you go with server-side rendering (SSR) or a separate frontend-backend architecture? Explain your decision. If we use the SSR, in client side it's faster. better than client side rending.
 
-## React Compiler
+Technology Stack: Which frontend technology would you choose, and why (e.g., React, Vue, etc.)? React is a documentation.Vue is a framework. Vue can have limitations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Which backend technology would you choose, (e.g., Node & Express, Python & Django, Java & SpringBoot), and why? Depend on the frontend technology. Need to choose backend technology which easy to implement with frontend
 
-## Expanding the ESLint configuration
+Cloud Infrastructure: Which cloud provider (AWS, Azure, GCP) and services would you use to deploy your platform, and why? AWS. Easy to learn
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Scalability: How would you design the system to handle a significant increase in traffic (e.g., Black Friday)? Increase server capacitity.
+
+Part2 Server: npm start http://localhost:3000/
+
+Client: npm run dev http://localhost:5173/
